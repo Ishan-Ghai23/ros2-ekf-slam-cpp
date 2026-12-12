@@ -88,7 +88,7 @@ ros2 run my_robot_controller control2
 
 This repository is an **active working prototype**, not a finished production SLAM stack. While Mahalanobis gating produces a noticeably cleaner map than raw odometry/scan projection, several deliberate trade-offs and known edge cases remain:
 
-* **Fixed 10-Landmark Sliding Window (Stale State Trade-off):** To avoid unbounded $O(N^2)$ covariance matrix growth and keep memory/compute overhead predictable on lightweight hardware, the state vector is capped at 10 active landmarks ($23 \times 23$ covariance matrix). When capacity is reached, the oldest landmark is evicted—meaning previously mapped areas can go stale or be re-initialized if the robot revisits them later.
+* **Fixed 10-Landmark Sliding Window (Stale State Trade-off):** To avoid unbounded $O(N^2)$ covariance matrix growth and keep memory/compute overhead predictable on lightweight hardware, the state vector is capped at 10 active landmarks ($23 \times 23$ covariance matrix). When capacity is reached, the oldest landmark is evicted meaning previously mapped areas can go stale or be re-initialized if the robot revisits them later.
 * **Single-Ray Sampling:** In `scancallback`, the node currently processes the first valid LiDAR hit under 3.0 m per scan rather than clustering full obstacle centroids, which limits feature repeatability in complex environments.
 * **Ongoing Tuning:** Sensor noise covariances ($Q$ and $R$) and Jacobian linearization points are actively being refined to further reduce long-horizon trajectory drift.
 
