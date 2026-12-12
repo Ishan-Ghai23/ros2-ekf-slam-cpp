@@ -394,34 +394,24 @@ class ekf : public rclcpp::Node{
         0.0,  // x
         0.0,  // y
         0.0,  // theta
-
         0.0,  // landmark 1 x
         0.0,  // landmark 1 y
-
         0.0,  // landmark 2 x
         0.0,  // landmark 2 y
-
         0.0,  // landmark 3 x
         0.0,  // landmark 3 y
-
         0.0,  // landmark 4 x
         0.0,  // landmark 4 y
-
         0.0,  // landmark 5 x
         0.0,  // landmark 5 y
-
         0.0,  // landmark 6 x
         0.0,  // landmark 6 y
-
         0.0,  // landmark 7 x
         0.0,  // landmark 7 y
-
         0.0,  // landmark 8 x
         0.0,  // landmark 8 y
-
         0.0,  // landmark 9 x
         0.0,  // landmark 9 y
-
         0.0,  // landmark 10 x
         0.0   // landmark 10 y
     };
