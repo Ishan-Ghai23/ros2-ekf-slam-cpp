@@ -6,16 +6,19 @@ Built from first principles to deeply understand the mathematics of Extended Kal
 ### 1. Custom Differential-Drive Robot Platform:
 
 ![Custom Robot URDF in Gazebo](model.png) 
+
 *Custom differential-drive mobile robot modeled in URDF/Gazebo equipped with wheel encoders (`/odom`) and a top-mounted 2D LiDAR sensor (`/scan`) and front-mounted cameras.*
 
 ### 2. Baseline: Raw Odometry & Unfiltered LiDAR Projection:
 
 ![Raw Scan Projection Without Data Association](unclean.png) 
-*Without probabilistic filtering and landmark association, odometry drift causes sudden pose jumps while raw LiDAR hits smear into creating duplicated wall artifacts.*
+
+*Without probabilistic filtering and landmark association, odometry drift can cause sudden pose jumps while raw LiDAR can create duplicated wall artifacts.*
 
 ### 3. EKF-SLAM with Mahalanobis Data Association:
 
 ![Live Gazebo Sim, C++ EKF-SLAM Logs, and Python Map Maker GUI](IMG_6311.jpg) 
+
 *Full closed-loop simulation running in Gazebo alongside live C++ EKF-SLAM covariance/Mahalanobis console logs and real-time trajectory/landmark rendering in the Python Map Maker GUI.*
 
 ---
